@@ -1,0 +1,762 @@
+{
+  "metrics": {
+    "total": 20,
+    "top1_correct": 2,
+    "top3_correct": 6,
+    "top5_correct": 11,
+    "mrr": 0.24375000000000005,
+    "top1_accuracy": 0.1,
+    "top3_accuracy": 0.3,
+    "top5_accuracy": 0.55
+  },
+  "results": [
+    {
+      "query_id": "5e632c92-ea85-47f8-a1c5-82f45f6319fe",
+      "query_text": "\"I'm watching TV tonight on a weekend.\"",
+      "start_action": "watch tv",
+      "routine_context": "Evening Weekend",
+      "location": "LivingRoom",
+      "ground_truth": [
+        "step out",
+        "entertain guests",
+        "leave home"
+      ],
+      "predictions": [
+        {
+          "action": "take medicine",
+          "probability": 0.21113505959510803
+        },
+        {
+          "action": "relax",
+          "probability": 0.12469678372144699
+        },
+        {
+          "action": "work at table",
+          "probability": 0.09333380311727524
+        },
+        {
+          "action": "step out",
+          "probability": 0.08920535445213318
+        },
+        {
+          "action": "toilet",
+          "probability": 0.06956419348716736
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": true
+    },
+    {
+      "query_id": "a69eebef-cd3e-4e56-9982-96b7327a9c76",
+      "query_text": "I'm reading on a weekend night.",
+      "start_action": "read",
+      "routine_context": "Night Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "work",
+        "toilet",
+        "sleep"
+      ],
+      "predictions": [
+        {
+          "action": "work at desk",
+          "probability": 0.20544810593128204
+        },
+        {
+          "action": "groom",
+          "probability": 0.10545690357685089
+        },
+        {
+          "action": "toilet",
+          "probability": 0.09546787291765213
+        },
+        {
+          "action": "take medicine",
+          "probability": 0.09398339688777924
+        },
+        {
+          "action": "sleep",
+          "probability": 0.075383760035038
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "0dda8b61-31e5-4e94-9f3e-c3bd47bed0fa",
+      "query_text": "\"I'm getting dressed late on a Saturday night.\"",
+      "start_action": "dress",
+      "routine_context": "Night Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "personal hygiene",
+        "work",
+        "sleep"
+      ],
+      "predictions": [
+        {
+          "action": "evening meds",
+          "probability": 0.1734781414270401
+        },
+        {
+          "action": "drink",
+          "probability": 0.15119947493076324
+        },
+        {
+          "action": "read",
+          "probability": 0.13214202225208282
+        },
+        {
+          "action": "watch tv",
+          "probability": 0.09902206063270569
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.06427266448736191
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": true
+    },
+    {
+      "query_id": "3047e823-dc29-4e11-8e31-a84d756cefb6",
+      "query_text": "\"I'm washing breakfast dishes this morning on the weekend.\"",
+      "start_action": "wash breakfast dishes",
+      "routine_context": "Morning Weekend",
+      "location": "Kitchen",
+      "ground_truth": [
+        "dress"
+      ],
+      "predictions": [
+        {
+          "action": "work at desk",
+          "probability": 0.1886049211025238
+        },
+        {
+          "action": "groom",
+          "probability": 0.1671094447374344
+        },
+        {
+          "action": "dress",
+          "probability": 0.12564940750598907
+        },
+        {
+          "action": "bathe",
+          "probability": 0.107693150639534
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.07393591850996017
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "d9a5b122-8691-450a-bb2c-27b38814ecf6",
+      "query_text": "'I'm using the toilet in the morning on a weekend.'",
+      "start_action": "toilet",
+      "routine_context": "Morning Weekend",
+      "location": "Bathroom",
+      "ground_truth": [
+        "cook breakfast",
+        "morning meds",
+        "eat breakfast"
+      ],
+      "predictions": [
+        {
+          "action": "work",
+          "probability": 0.10445233434438705
+        },
+        {
+          "action": "phone",
+          "probability": 0.10399457067251205
+        },
+        {
+          "action": "work at table",
+          "probability": 0.10282895714044571
+        },
+        {
+          "action": "dress",
+          "probability": 0.09517613798379898
+        },
+        {
+          "action": "work on computer",
+          "probability": 0.09147445112466812
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "53555049-6069-4a08-96a5-3724e6525de1",
+      "query_text": "\"I'm getting dressed on a Saturday morning.\"",
+      "start_action": "dress",
+      "routine_context": "Morning Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "groom",
+        "work",
+        "work"
+      ],
+      "predictions": [
+        {
+          "action": "drink",
+          "probability": 0.16187112033367157
+        },
+        {
+          "action": "work at table",
+          "probability": 0.14728206396102905
+        },
+        {
+          "action": "work on computer",
+          "probability": 0.13202787935733795
+        },
+        {
+          "action": "phone",
+          "probability": 0.08780906349420547
+        },
+        {
+          "action": "toilet",
+          "probability": 0.07250232249498367
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "567d65f7-e86c-458e-b8a8-03a6d0620f45",
+      "query_text": "\"I'm doing my personal hygiene routine on a weekend morning.\"",
+      "start_action": "personal hygiene",
+      "routine_context": "Morning Weekend",
+      "location": "Bathroom",
+      "ground_truth": [
+        "read",
+        "toilet",
+        "relax"
+      ],
+      "predictions": [
+        {
+          "action": "dress",
+          "probability": 0.24306325614452362
+        },
+        {
+          "action": "take medicine",
+          "probability": 0.07426434755325317
+        },
+        {
+          "action": "morning meds",
+          "probability": 0.07380862534046173
+        },
+        {
+          "action": "phone",
+          "probability": 0.06929279118776321
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.05478006601333618
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "e3c781ee-c7aa-4a6c-b721-f2451a2d9b7e",
+      "query_text": "'I'm washing the dinner dishes late on a Saturday.'",
+      "start_action": "wash dinner dishes",
+      "routine_context": "Night Weekend",
+      "location": "Kitchen",
+      "ground_truth": [
+        "evening meds",
+        "personal hygiene"
+      ],
+      "predictions": [
+        {
+          "action": "dress",
+          "probability": 0.16496926546096802
+        },
+        {
+          "action": "work at desk",
+          "probability": 0.1253853589296341
+        },
+        {
+          "action": "groom",
+          "probability": 0.11715476959943771
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.10194428265094757
+        },
+        {
+          "action": "toilet",
+          "probability": 0.06279149651527405
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": true
+    },
+    {
+      "query_id": "b6050b42-f54b-4517-9979-48f4401b916d",
+      "query_text": "\"I'm getting dressed in the evening on a weekend.\"",
+      "start_action": "dress",
+      "routine_context": "Evening Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "toilet",
+        "watch tv"
+      ],
+      "predictions": [
+        {
+          "action": "drink",
+          "probability": 0.20757250487804413
+        },
+        {
+          "action": "watch tv",
+          "probability": 0.19737283885478973
+        },
+        {
+          "action": "phone",
+          "probability": 0.08144262433052063
+        },
+        {
+          "action": "sleep out of bed",
+          "probability": 0.06517788767814636
+        },
+        {
+          "action": "wash dinner dishes",
+          "probability": 0.06352445483207703
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "49587cd2-6a7d-4ddd-b0cb-1066543fb000",
+      "query_text": "'I'm watching TV in the afternoon on a weekend.'",
+      "start_action": "watch tv",
+      "routine_context": "Afternoon Weekend",
+      "location": "LivingRoom",
+      "ground_truth": [
+        "take medicine",
+        "drink",
+        "wash dishes"
+      ],
+      "predictions": [
+        {
+          "action": "take medicine",
+          "probability": 0.19805540144443512
+        },
+        {
+          "action": "relax",
+          "probability": 0.1796838790178299
+        },
+        {
+          "action": "step out",
+          "probability": 0.10759008675813675
+        },
+        {
+          "action": "sleep out of bed",
+          "probability": 0.07097985595464706
+        },
+        {
+          "action": "toilet",
+          "probability": 0.06043485924601555
+        }
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "0adbeca9-e6a7-4715-b0b1-4d61fc990c03",
+      "query_text": "'I'm using my phone late on a Saturday.'",
+      "start_action": "phone",
+      "routine_context": "Night Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "sleep"
+      ],
+      "predictions": [
+        {
+          "action": "evening meds",
+          "probability": 0.15127111971378326
+        },
+        {
+          "action": "bed toilet transition",
+          "probability": 0.11941605061292648
+        },
+        {
+          "action": "sleep",
+          "probability": 0.11301577091217041
+        },
+        {
+          "action": "toilet",
+          "probability": 0.09618423879146576
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.09114466607570648
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "68a025a4-039c-43f4-a1c2-aad5f2f11763",
+      "query_text": "'I'm working in the afternoon on the weekend.'",
+      "start_action": "work",
+      "routine_context": "Afternoon Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "personal hygiene",
+        "dress",
+        "leave home"
+      ],
+      "predictions": [
+        {
+          "action": "work at desk",
+          "probability": 0.4909329116344452
+        },
+        {
+          "action": "take medicine",
+          "probability": 0.07135972380638123
+        },
+        {
+          "action": "work at table",
+          "probability": 0.06988556683063507
+        },
+        {
+          "action": "leave home",
+          "probability": 0.05409586802124977
+        },
+        {
+          "action": "toilet",
+          "probability": 0.04887009784579277
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": true
+    },
+    {
+      "query_id": "fb29d474-fb64-469a-9233-c6ac4e5e3a68",
+      "query_text": "'I'm working on my computer this afternoon on a weekend.'",
+      "start_action": "work on computer",
+      "routine_context": "Afternoon Weekend",
+      "location": "WorkArea",
+      "ground_truth": [
+        "drink",
+        "toilet",
+        "wash dishes"
+      ],
+      "predictions": [
+        {
+          "action": "cook lunch",
+          "probability": 0.545839250087738
+        },
+        {
+          "action": "take medicine",
+          "probability": 0.10548636317253113
+        },
+        {
+          "action": "leave home",
+          "probability": 0.058863140642642975
+        },
+        {
+          "action": "work at desk",
+          "probability": 0.036471620202064514
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.02712341584265232
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "93c1811d-9b1f-4389-a37f-19d598a338cb",
+      "query_text": "\"I'm getting dressed late on a Saturday.\"",
+      "start_action": "dress",
+      "routine_context": "Night Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "wash dishes",
+        "evening meds",
+        "groom"
+      ],
+      "predictions": [
+        {
+          "action": "evening meds",
+          "probability": 0.2295093983411789
+        },
+        {
+          "action": "read",
+          "probability": 0.17602849006652832
+        },
+        {
+          "action": "drink",
+          "probability": 0.12432665377855301
+        },
+        {
+          "action": "watch tv",
+          "probability": 0.07352849096059799
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.061126112937927246
+        }
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "top5_correct": true
+    },
+    {
+      "query_id": "16f420ab-da51-425d-b59b-89e559c3d7c1",
+      "query_text": "'I'm getting dressed late on a Saturday.'",
+      "start_action": "dress",
+      "routine_context": "Night Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "personal hygiene"
+      ],
+      "predictions": [
+        {
+          "action": "evening meds",
+          "probability": 0.3840026259422302
+        },
+        {
+          "action": "read",
+          "probability": 0.12184887379407883
+        },
+        {
+          "action": "drink",
+          "probability": 0.08670350164175034
+        },
+        {
+          "action": "watch tv",
+          "probability": 0.07172798365354538
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.0702044814825058
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": true
+    },
+    {
+      "query_id": "6ea69a0c-c2cd-4e86-a11c-23ac3a473785",
+      "query_text": "'I'm having a drink late on a Friday night.'",
+      "start_action": "drink",
+      "routine_context": "Night Weekend",
+      "location": "Kitchen",
+      "ground_truth": [
+        "work on computer",
+        "work on computer",
+        "work on computer"
+      ],
+      "predictions": [
+        {
+          "action": "groom",
+          "probability": 0.34586477279663086
+        },
+        {
+          "action": "dress",
+          "probability": 0.14678722620010376
+        },
+        {
+          "action": "evening meds",
+          "probability": 0.0777524933218956
+        },
+        {
+          "action": "work at desk",
+          "probability": 0.0748569667339325
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.07234568148851395
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "b707180b-03ed-4311-9fbc-33f2191b4b27",
+      "query_text": "\"I'm getting dressed on a weekend morning.\"",
+      "start_action": "dress",
+      "routine_context": "Morning Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "work",
+        "morning meds",
+        "cook breakfast"
+      ],
+      "predictions": [
+        {
+          "action": "drink",
+          "probability": 0.17833080887794495
+        },
+        {
+          "action": "work at table",
+          "probability": 0.14556431770324707
+        },
+        {
+          "action": "phone",
+          "probability": 0.1290416717529297
+        },
+        {
+          "action": "work on computer",
+          "probability": 0.10181738436222076
+        },
+        {
+          "action": "toilet",
+          "probability": 0.06683480739593506
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "127d28f4-6aa7-45e5-8375-63fb819225f8",
+      "query_text": "'I'm going to relax this morning on a weekend.'",
+      "start_action": "relax",
+      "routine_context": "Morning Weekend",
+      "location": "LivingRoom",
+      "ground_truth": [
+        "entertain guests",
+        "relax",
+        "entertain guests"
+      ],
+      "predictions": [
+        {
+          "action": "sleep",
+          "probability": 0.14510732889175415
+        },
+        {
+          "action": "toilet",
+          "probability": 0.11549718677997589
+        },
+        {
+          "action": "evening meds",
+          "probability": 0.10197728127241135
+        },
+        {
+          "action": "groom",
+          "probability": 0.10138984024524689
+        },
+        {
+          "action": "personal hygiene",
+          "probability": 0.06798456609249115
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "bc294b49-2e9e-4040-ad66-90263b47d4f5",
+      "query_text": "\"I'm getting dressed this afternoon on a weekend.\"",
+      "start_action": "dress",
+      "routine_context": "Afternoon Weekend",
+      "location": "Bedroom",
+      "ground_truth": [
+        "work",
+        "work",
+        "groom"
+      ],
+      "predictions": [
+        {
+          "action": "drink",
+          "probability": 0.16192083060741425
+        },
+        {
+          "action": "work at table",
+          "probability": 0.12857882678508759
+        },
+        {
+          "action": "phone",
+          "probability": 0.12218482792377472
+        },
+        {
+          "action": "work on computer",
+          "probability": 0.09086622297763824
+        },
+        {
+          "action": "take medicine",
+          "probability": 0.07204540818929672
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    },
+    {
+      "query_id": "d3898d61-bd2b-40fc-888c-017fcc9a1074",
+      "query_text": "'I'm coming home in the evening on a weekend.'",
+      "start_action": "enter home",
+      "routine_context": "Evening Weekend",
+      "location": "OutsideDoor",
+      "ground_truth": [
+        "wash dishes"
+      ],
+      "predictions": [
+        {
+          "action": "personal hygiene",
+          "probability": 0.11318822205066681
+        },
+        {
+          "action": "phone",
+          "probability": 0.10363755375146866
+        },
+        {
+          "action": "watch tv",
+          "probability": 0.09593365341424942
+        },
+        {
+          "action": "dress",
+          "probability": 0.09083493798971176
+        },
+        {
+          "action": "drink",
+          "probability": 0.08384204655885696
+        }
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "top5_correct": false
+    }
+  ],
+  "routine_performance": {
+    "Evening Weekend": {
+      "total": 3,
+      "correct": 1
+    },
+    "Night Weekend": {
+      "total": 7,
+      "correct": 3
+    },
+    "Morning Weekend": {
+      "total": 6,
+      "correct": 1
+    },
+    "Afternoon Weekend": {
+      "total": 4,
+      "correct": 1
+    }
+  }
+}
